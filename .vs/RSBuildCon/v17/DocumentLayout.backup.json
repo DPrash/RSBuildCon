@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Personal\\RSBuildCon\\RSBuildCon\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{528B0416-8D03-400E-BD88-624CCA5C1011}|RSBuildCon\\RSBuildCon.csproj|d:\\personal\\rsbuildcon\\rsbuildcon\\rsbuildcon\\filters\\sessionfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{528B0416-8D03-400E-BD88-624CCA5C1011}|RSBuildCon\\RSBuildCon.csproj|solutionrelative:rsbuildcon\\filters\\sessionfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{528B0416-8D03-400E-BD88-624CCA5C1011}|RSBuildCon\\RSBuildCon.csproj|d:\\personal\\rsbuildcon\\rsbuildcon\\rsbuildcon\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{528B0416-8D03-400E-BD88-624CCA5C1011}|RSBuildCon\\RSBuildCon.csproj|solutionrelative:rsbuildcon\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{528B0416-8D03-400E-BD88-624CCA5C1011}|RSBuildCon\\RSBuildCon.csproj|d:\\personal\\rsbuildcon\\rsbuildcon\\rsbuildcon\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{528B0416-8D03-400E-BD88-624CCA5C1011}|RSBuildCon\\RSBuildCon.csproj|solutionrelative:rsbuildcon\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{528B0416-8D03-400E-BD88-624CCA5C1011}|RSBuildCon\\RSBuildCon.csproj|d:\\personal\\rsbuildcon\\rsbuildcon\\rsbuildcon\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{528B0416-8D03-400E-BD88-624CCA5C1011}|RSBuildCon\\RSBuildCon.csproj|solutionrelative:rsbuildcon\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{528B0416-8D03-400E-BD88-624CCA5C1011}|RSBuildCon\\RSBuildCon.csproj|d:\\personal\\rsbuildcon\\rsbuildcon\\rsbuildcon\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{528B0416-8D03-400E-BD88-624CCA5C1011}|RSBuildCon\\RSBuildCon.csproj|solutionrelative:rsbuildcon\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SessionFilter.cs",
+              "DocumentMoniker": "D:\\Personal\\RSBuildCon\\RSBuildCon\\RSBuildCon\\Filters\\SessionFilter.cs",
+              "RelativeDocumentMoniker": "RSBuildCon\\Filters\\SessionFilter.cs",
+              "ToolTip": "D:\\Personal\\RSBuildCon\\RSBuildCon\\RSBuildCon\\Filters\\SessionFilter.cs",
+              "RelativeToolTip": "RSBuildCon\\Filters\\SessionFilter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T16:16:33.468Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "D:\\Personal\\RSBuildCon\\RSBuildCon\\RSBuildCon\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "RSBuildCon\\Controllers\\AccountController.cs",
+              "ToolTip": "D:\\Personal\\RSBuildCon\\RSBuildCon\\RSBuildCon\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "RSBuildCon\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T15:52:16.872Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\Personal\\RSBuildCon\\RSBuildCon\\RSBuildCon\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "RSBuildCon\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\Personal\\RSBuildCon\\RSBuildCon\\RSBuildCon\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "RSBuildCon\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABAAAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-17T15:51:31.41Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "D:\\Personal\\RSBuildCon\\RSBuildCon\\RSBuildCon\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "RSBuildCon\\Views\\Account\\Login.cshtml",
+              "ToolTip": "D:\\Personal\\RSBuildCon\\RSBuildCon\\RSBuildCon\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "RSBuildCon\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-17T15:51:07.22Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Personal\\RSBuildCon\\RSBuildCon\\RSBuildCon\\Program.cs",
+              "RelativeDocumentMoniker": "RSBuildCon\\Program.cs",
+              "ToolTip": "D:\\Personal\\RSBuildCon\\RSBuildCon\\RSBuildCon\\Program.cs",
+              "RelativeToolTip": "RSBuildCon\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAqwBkAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T15:46:33.362Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
